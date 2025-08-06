@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Anu",
+      "username": "Anu",
+      "email": "anu@gmail.com",
+      "phone": "64386645",
+      "website": "anu.org"
+    },
+    {
+      "id": "1",
+      "name": "Chiru",
+      "username": "Chiru",
+      "email": "chiru@gmail.com",
+      "phone": "643885876345",
+      "website": "chiru.org"
+    },
+    {
+      "id": "1",
+      "name": "Vihu",
+      "username": "Vihu",
+      "email": "vihu@gmail.com",
+      "phone": "564568658",
+      "website": "vihu.org"
+    },
+    {
+      "id": "dc16",
+      "name": "Ana",
+      "email": "ana@gmail.com",
+      "phone": "65436534695"
+    }
+  ]
+}
